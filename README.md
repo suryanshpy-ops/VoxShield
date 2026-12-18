@@ -35,7 +35,7 @@ No login, no panic button, no stealth black screen — the whole product lives i
     ├── package.json
     ├── index.html            # Google Fonts: Space Grotesk, Manrope, Great Vibes
     ├── vite.config.js
-    ├── tailwind.config.js
+    ├── tailwind.config.js           #suryanshsingh
     ├── postcss.config.js
     └── src/
         ├── main.jsx
